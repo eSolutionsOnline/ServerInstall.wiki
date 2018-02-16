@@ -40,7 +40,7 @@ Then installing some core packages
 1. libpcre3-dev
 1. build-essential
 
-The script then sets the timezone *_user input required_* configures `Beanstalkd` and configures `Supervisor`
+The script then sets the timezone **_user input required_** configures `Beanstalkd` and configures `Supervisor`
 
 ## Nginx PHP7.2-FPM _nginxphp72fpm.sh_
 ## MySQL _mysql.sh_
