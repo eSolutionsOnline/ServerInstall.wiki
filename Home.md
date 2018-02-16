@@ -1,5 +1,7 @@
 You must have been through the prerequisite check _See [prerequisite](https://github.com/eSolutionsOnline/ServerInstall/wiki/Prerequisite)_ 
 
+To understand how it works _See [The Script](https://github.com/eSolutionsOnline/ServerInstall/wiki/The-Script)_ 
+
 ### Files
 - cleanup.sh
 - core.sh
