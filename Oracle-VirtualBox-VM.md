@@ -1,4 +1,4 @@
-In this example we are using Oracle VirtualBox and installing ubuntu-16.04.3-server-amd64 from a .ISO
+In this example we are using Oracle VirtualBox and installing ubuntu-16.04.3-server-amd64 from an .ISO
 
 #### Create the server
 - Create a VM
