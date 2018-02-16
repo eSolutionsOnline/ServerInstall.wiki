@@ -55,7 +55,6 @@ Then installs some core packages
 1. php7.2-imap
 1. php7.2-soap
 1. php7.2-intl
-1. php7.2-mysql
 1. php7.2-bcmath
 1. php7.2-mbstring
 1. php7.2-readline
