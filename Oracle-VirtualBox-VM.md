@@ -4,7 +4,7 @@ In this example we are using Oracle VirtualBox and installing ubuntu-16.04.3-ser
 - Create a VM
 - If you do not have one create a host-only network make a note of the IP range (192.168.99.1)
 - Set up network 1 as a NAT
-- Set up network 1 as a host-only
+- Set up network 2 as a host-only
 - Boot up the server for the first time and accept the defaults
 - If it asks you about region or country then select your region or country
 - If you are asked to install elements select 'standard system utilities' and 'OpenSSH'
