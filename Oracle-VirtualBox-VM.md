@@ -34,6 +34,6 @@ run `sudo nano /etc/network/interfaces`
 
 Save the file and reboot
 
-Once the server is up you should be able to SSH `ssh dave@192.168.99.99` once logged in check the internet connection _See [check connection](#connection)_
+Once the server is up you should be able to SSH `ssh dave@192.168.99.99` once logged in check the internet connection _See [check connection](#connection)_ and _See [check SSH or SSHFS to a server](https://github.com/eSolutionsOnline/ServerInstall/wiki/SSH-or-SSHFS-to-a-server)_
 
 You are now ready to run the install script
