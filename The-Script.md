@@ -22,7 +22,7 @@ Next it will execute the scripts in the order above.
 
 The first thing is updating APT-GET and then installing some PPAs
 
-Then installing some core packages
+Then installs some core packages
 1. git
 1. ntp
 1. ufw
@@ -43,5 +43,36 @@ Then installing some core packages
 The script then sets the timezone **_user input required_** configures `Beanstalkd` and configures `Supervisor`
 
 ## Nginx PHP7.2-FPM _nginxphp72fpm.sh_
+The first thing is updating APT-GET and then installing some PPAs
+
+Then installs some core packages
+1. nginx
+1. php7.2-cli
+1. php7.2-dev
+1. php7.2-xml
+1. php7.2-zip
+1. php7.2-curl
+1. php7.2-imap
+1. php7.2-soap
+1. php7.2-intl
+1. php7.2-mysql
+1. php7.2-bcmath
+1. php7.2-mbstring
+1. php7.2-readline
+1. php7.2-memcached
+1. php-xdebug php7.2-fpm
+
+The script then installs and configures Composer 🎼 updates the CLI settings for PHP7.2 and installs the temporary server config using the settings from the initial script for the Nginx server.
+
+You will be asked **_user input required_** if this is a development server (the default is no) which will set `display_errors = Off` it will then continue to configure PHP-7.2-FPM 
+
+The script then sets up the current user to run the Nginx server and then restarts the services
+
+**_Note:_**
+After the last action in this script you will require the password again as there was a change to the user account.
+
 ## MySQL _mysql.sh_
+No action is preformed yet
+
 ## Cleanup _cleanup.sh_
+The clean up script cleans up the repos enables swap memory and minimises the disk image.
