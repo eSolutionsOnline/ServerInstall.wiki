@@ -32,11 +32,11 @@ Then installs some core packages
 1. ntpdate
 1. git-flow
 1. git-core
-1. memcached
 1. supervisor
 1. beanstalkd
 1. libmcrypt4
 1. redis-server
+1. memcached
 1. libpcre3-dev
 1. build-essential
 
