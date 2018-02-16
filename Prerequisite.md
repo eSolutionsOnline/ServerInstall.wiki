@@ -1,4 +1,3 @@
-## Prerequisite
 You must have a Ubuntu 16.04 AMD 64 running with internet connection _See [check connection](#connection)_, the 
 server must be capable of receiving an SSH connection _See [install SSH](#instalssh)_.
 
