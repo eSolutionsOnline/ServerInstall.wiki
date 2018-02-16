@@ -14,6 +14,8 @@ It will create the folder to store the other script files and then download them
 
 It will then create the path `/home/$user/$appname/web/` and a file called `index.php` which contains the `phpinfo()` function.
 
+Once all the scripts have been executed `install.sh` will delete the other scripts and self destruct 💥 
+
 Next it will execute the scripts in the order above.
 
 ## Core _core.sh_
