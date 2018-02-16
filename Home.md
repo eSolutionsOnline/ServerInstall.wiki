@@ -6,3 +6,7 @@ You must have been through the prerequisite check _See [prerequisite](https://gi
 - install.sh
 - mysql.sh
 - nginxphp72fpm.sh
+
+To start in the install you need to run 
+
+`wget https://raw.githubusercontent.com/eSolutionsOnline/ServerInstall/master/install.sh && chmod 0777 install.sh && ./install.sh`
