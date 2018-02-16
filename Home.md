@@ -1,2 +1,7 @@
-Welcome to the ServerInstall wiki!
-jhjkhjk[iuoi](gjhgjh)
+
+### Files
+- cleanup.sh
+- core.sh
+- install.sh
+- mysql.sh
+- nginxphp72fpm.sh
