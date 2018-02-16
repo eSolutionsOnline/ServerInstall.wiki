@@ -1,1 +1,1 @@
-You must have been through the prerequisite check _See [prerequisite](#prerequisite)_ 
+You must have been through the prerequisite check _See [prerequisite](https://github.com/eSolutionsOnline/ServerInstall/wiki/Prerequisite)_ 
