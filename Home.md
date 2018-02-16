@@ -10,3 +10,9 @@ You must have been through the prerequisite check _See [prerequisite](https://gi
 To start in the install you need to run 
 
 `wget https://raw.githubusercontent.com/eSolutionsOnline/ServerInstall/master/install.sh && chmod 0777 install.sh && ./install.sh`
+
+You will need:
+- A non-root user with sudo access
+- The password for this account
+- A server with internet access
+- An application name
