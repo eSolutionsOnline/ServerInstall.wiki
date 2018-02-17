@@ -1,1 +1,5 @@
-repository
+To clone repository use the command `git clone git@github.com:eSolutionsOnline/ServerInstall.git`
+
+If this is a development server you will need to add the RSA public key to your GitHub account but if this is a production server then you will need to add this as a deploy key.
+
+If you want to clone the repository in to a different folder then add the folder name to the end of the command `git clone git@github.com:eSolutionsOnline/ServerInstall.git folderName`
