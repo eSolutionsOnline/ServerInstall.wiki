@@ -1,0 +1,1 @@
+In this script we use UFW as the firewall 
