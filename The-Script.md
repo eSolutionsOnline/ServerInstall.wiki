@@ -90,5 +90,7 @@ First the script generates an RSA key pair then copies it to the user folder
 
 You have an option to set up the GitHub user details, next is the set up of the GitHub branch info on the command line then makes the application folder the default when logging in.
 
+You have the option to add an SSH key
+
 ## Cleanup _cleanup.sh_
 The clean up script cleans up the repos enables swap memory and minimises the disk image.
