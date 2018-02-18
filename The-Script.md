@@ -91,6 +91,7 @@ You have the option to add an SSH key
 
 ## Security _security.sh_
 
+You are first asked if you have added a public key so that the script can secure the SSH config, then the script sets the firewall config and asked if you would like to disable it.
 
 ## Cleanup _cleanup.sh_
 The clean up script cleans up the repos enables swap memory and minimises the disk image.
