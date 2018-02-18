@@ -47,6 +47,7 @@ The first thing is updating APT-GET and then installing some PPAs
 
 Then installs some core packages
 1. nginx
+1. php7.2-gd
 1. php7.2-cli
 1. php7.2-zip
 1. php7.2-intl
