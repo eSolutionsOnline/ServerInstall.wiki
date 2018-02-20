@@ -5,6 +5,8 @@ This page will take to step-by-step and explain what the script will do.
 - core.sh
 - nginxphp72fpm.sh
 - mysql.sh
+- userconfig.sh
+- security.sh
 - cleanup.sh
 
 ## Install _install.sh_
@@ -83,6 +85,8 @@ Prior to the install you will be asked to set the password for MySQL to `passwor
 The script then updates the bind address so that you can connect remotely then creates a test DB using the app name you entered
 
 A new password is generated and shown on screen and the test page is updated.
+
+## User Config _userconfig.sh_
 
 First the script generates an RSA key pair then copies it to the user folder
 
