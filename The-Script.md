@@ -3,8 +3,7 @@ This page will take to step-by-step and explain what the script will do.
 ### Files _in order of execution_
 - install.sh
 - core.sh
-- nginxphp72fpm.sh
-- mysql.sh
+- nginxphp71fpm.sh, nginxphp72fpm.sh
 - userconfig.sh
 - security.sh
 - cleanup.sh
@@ -72,9 +71,6 @@ The script then sets up the current user to run the Nginx server and then restar
 
 **_Note:_**
 After the last action in this script you will require the password again as there was a change to the user account.
-
-## MySQL _mysql.sh_
-The first thing is updating APT-GET
 
 Then installs some core packages
 1. php7.2-mysql
