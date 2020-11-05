@@ -25,3 +25,7 @@ Delete a user and the home drive
 
 `sudo deluser barry && rm -R /home/barry`
 
+## Default login path
+logged in as the user run `nano ~/.profile` then add `cd /the/path/you/want/at/logon` and save
+
+
