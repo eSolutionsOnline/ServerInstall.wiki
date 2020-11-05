@@ -1,13 +1,27 @@
-In this example 
+In this example we will using the name **barry** for our user. The following command assume you are using the root account `sudo su`
 
+## Add a new user
 
-## Adding a new user
-You will need a user account with sudo access lets say we call this user **barry**
+### Create a user with a home drive
+`useradd -m -d /home/barry barry`
+
+### Add the user to the sudo group
+`adduser barry sudo`
+
+### Fix the default shell for the user
+`usermod -s /bin/bash barry`
+
+### Set a password for the user
+`passwd barry`
+
+### Command Concatenation
+You can concatenate the above commands on one line using `&&` between each command
 
 `useradd -m -d /home/barry barry && adduser barry sudo && usermod -s /bin/bash barry && passwd barry`
 
-Add a password for the new user
 
-## To delete a user
+## Delete a user
+Delete a user and the home drive
 
 `sudo deluser barry && rm -R /home/barry`
+
